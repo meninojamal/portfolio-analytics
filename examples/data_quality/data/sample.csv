@@ -1,0 +1,5 @@
+record_id,date,channel,score
+demo-001,2026-01-02,web,9
+demo-002,2026-01-03,email,8
+demo-002,2026-01-04,phone,12
+demo-004,2026-01-05,,7
